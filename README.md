@@ -1,0 +1,1 @@
+A full-stack web application with separate frontend and backend modules. The project includes a modern JavaScript frontend (React/Node) and a backend service (WelZoneApp) for handling business logic, APIs, and database interactions. Designed to demonstrate modular project structure, scalable architecture, and smooth integration between client and server.
